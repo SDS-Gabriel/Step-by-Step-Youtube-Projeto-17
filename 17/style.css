@@ -1,0 +1,24 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+body { background: #111827; display: flex; justify-content: center; align-items: center; height: 100vh; }
+
+.navbar { background: #1e293b; padding: 10px; border-radius: 50px; display: inline-flex; position: relative; }
+
+.navbar ul { display: flex; list-style: none; position: relative; }
+
+.navbar li a { padding: 15px 30px; text-decoration: none; color: #fff; display: block; z-index: 2; position: relative; }
+
+/* O indicador */
+.nav-indicator {
+    position: absolute; height: 45px; background: #38bdf8;
+    border-radius: 50px; z-index: 1;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    left: 10px; width: 90px; /* Largura inicial */
+}
+
+/* Lógica: Quando o LI é hover, o indicador muda */
+.navbar li:nth-child(1):hover ~ .nav-indicator { width: 90px; left: 0px; }
+.navbar li:nth-child(2):hover ~ .nav-indicator { width: 110px; left: 90px; }
+.navbar li:nth-child(3):hover ~ .nav-indicator { width: 105px; left: 200px; }
+.navbar li:nth-child(4):hover ~ .nav-indicator { width: 90px; left: 305px; }
+.navbar li:nth-child(5):hover ~ .nav-indicator { width: 100px; left: 395px; }
